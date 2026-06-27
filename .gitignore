@@ -1,0 +1,27 @@
+﻿# API keys and secrets
+.env
+
+# Model and data artifacts
+*.db
+*.pkl
+*.joblib
+*.parquet
+*.csv
+chroma_db/
+mlruns/
+
+# Notebook artifacts
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Day outputs (raw results)
+day01_llm_fundamentals/outputs/
